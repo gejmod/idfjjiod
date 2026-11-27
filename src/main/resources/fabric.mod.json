@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "forgottenrealms",
+  "version": "${version}",
+  "name": "Forgotten Realms",
+  "description": "20 generated structures with custom mobs, bosses, artifacts and loot. Locate them with /locate structure forgottenrealms:<name>.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.forgottenrealms.ForgottenRealms"],
+    "client": ["com.forgottenrealms.client.ForgottenRealmsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
